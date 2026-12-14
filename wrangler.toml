@@ -1,0 +1,11 @@
+name = "secure-identity"
+main = "src/worker.js"
+compatibility_date = "2024-11-01"
+
+routes = [
+  { pattern = "tunnel.naeuntest.com/secure*", zone_name = "naeuntest.com" }
+]
+
+[[r2_buckets]]
+binding = "FLAGS"
+bucket_name = "naeun-flags"
